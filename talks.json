@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of Artificial Intelligence",
+    "speakers": ["Dr. Evelyn Reed"],
+    "category": ["AI", "Machine Learning"],
+    "duration": 60,
+    "description": "A deep dive into the future of AI and its potential impact on society."
+  },
+  {
+    "title": "Building Scalable Web Applications",
+    "speakers": ["John Smith"],
+    "category": ["Web Development", "Scalability"],
+    "duration": 60,
+    "description": "Learn how to build web applications that can handle millions of users."
+  },
+  {
+    "title": "The Rise of Quantum Computing",
+    "speakers": ["Dr. Alan Grant", "Dr. Ellie Sattler"],
+    "category": ["Quantum Computing", "Physics"],
+    "duration": 60,
+    "description": "An introduction to the mind-bending world of quantum computing."
+  },
+  {
+    "title": "Cybersecurity in the Modern Age",
+    "speakers": ["Jane Doe"],
+    "category": ["Cybersecurity"],
+    "duration": 60,
+    "description": "Protecting yourself and your data from the latest cyber threats."
+  },
+  {
+    "title": "The Power of Data Visualization",
+    "speakers": ["Peter Weyland"],
+    "category": ["Data Science", "Visualization"],
+    "duration": 60,
+    "description": "Telling compelling stories with data through beautiful visualizations."
+  },
+  {
+    "title": "Ethical Considerations in Software Development",
+    "speakers": ["Dr. Ian Malcolm"],
+    "category": ["Ethics", "Software Development"],
+    "duration": 60,
+    "description": "A discussion on the ethical responsibilities of software developers."
+  }
+]
